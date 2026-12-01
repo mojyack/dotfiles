@@ -20,3 +20,5 @@
     cccmd ="scripts/get_maintainer.pl --nogit-fallback --norolestats --nom"
 [include]
     path = config.local
+[url "git@github.com:mojyack/"]
+	pushInsteadOf = https://github.com/mojyack/
